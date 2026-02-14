@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e6623298-a6e6-4643-bebf-b0ab4206176c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/image.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/nbactions.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/DAO/ClienteDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/DAO/ProductoDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/main/JDialogCliente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/main/JDialogProductos.form" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/main/JDialogProductos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/main/JFramePrincipal.form" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/main/JFramePrincipal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/main/Pedidos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/model/Cliente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/model/DetallePedido.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/model/Pedido.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ec/edu/iti/pedidos/model/Producto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/util/Util.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/META-INF/persistence.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/DAO/ClienteDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/DAO/ProductoDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogCliente$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogCliente.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$4.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$5.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$6.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$7.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$8.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$9$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos$9.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JDialogProductos.form" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JFramePrincipal$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JFramePrincipal$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JFramePrincipal$3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JFramePrincipal$4.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JFramePrincipal.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/JFramePrincipal.form" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/main/Pedidos.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/model/Cliente.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/model/DetallePedido.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/model/Pedido.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/ec/edu/iti/pedidos/model/Producto.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/util/Util.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="39dl657QRquKVFpI3zxCU9BJHt8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.JFramePrincipal.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/JOEL/Downloads/Semana6",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="JFramePrincipal" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ec.edu.iti.pedidos.main.JFramePrincipal" />
+      <module name="Pedidos" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ec.edu.iti.pedidos.main.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.JFramePrincipal" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e6623298-a6e6-4643-bebf-b0ab4206176c" name="Changes" comment="" />
+      <created>1771033650538</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771033650538</updated>
+      <workItem from="1771033663769" duration="2462000" />
+      <workItem from="1771036443994" duration="39000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
